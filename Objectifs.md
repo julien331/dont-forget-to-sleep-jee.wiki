@@ -1,12 +1,12 @@
 # Objectifs
 ## Principaux
-• Login
-• Gestion des accès par rôles
-• Ajout/modification/suppression de tâches
-• Marquer les tâches comme terminées
-• Recherche de tâches
-• Recherche d’utilisateurs
-• Pagination : affichage des taches sur plusieurs pages si trop pour afficher sur une page
+* Login
+* Gestion des accès par rôles
+* Ajout/modification/suppression de tâches
+* Marquer les tâches comme terminées
+* Recherche de tâches
+* Recherche d’utilisateurs
+* Pagination : affichage des taches sur plusieurs pages si trop pour afficher sur une page
 
 ## Secondaires
 * Administration

@@ -1,0 +1,12 @@
+| Route | Contrôleur | Page| Méthode | Remarques |
+| ------ | --------- | --------- | --------- | --------- |
+| / | HomeController | index.html | GET | Page de la liste des tâches |
+| /login | Securite page de login |  | GET et POST |  |
+| /signup| UserController | signup.html | GET et POST| |
+| autres routes de comptes | UserController | | GET et POST | oubli de mots de passe, etc... |
+| /tasks | TaskController | JSON | GET | liste des tâches en JSON |
+| /task/{id} | TaskController | task.html | GET | Consultation |
+| /task/{id} | TaskController |  | PATCH | Mise à jour|
+| /task/{id} | TaskController |  | DELETE | Suppression |
+| /task | TaskController |  | POST | Création |
+

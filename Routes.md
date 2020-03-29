@@ -8,5 +8,5 @@
 | /task/{id} | TaskController | task.html | GET | Consultation |
 | /task/{id} | TaskController |  | PATCH | Mise à jour|
 | /task/{id} | TaskController |  | DELETE | Suppression |
-| /task | TaskController |  | POST | Création |
+| /task | TaskController |  | GET et POST | Création (GET pour affichage du formulaire) |
 

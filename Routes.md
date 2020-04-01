@@ -6,7 +6,7 @@
 | autres routes de comptes | UserController | | GET et POST | oubli de mots de passe, etc... |
 | /tasks | TaskController | JSON | GET | liste des tâches en JSON |
 | /task/{id} | TaskController | task.html | GET | Consultation |
-| /task/{id} | TaskController |  | PATCH | Mise à jour|
+| /task/edit/{id} | TaskController |  | POST | Mise à jour|
 | /task/delete/{id} | TaskController |  | GET | Suppression |
 | /task | TaskController |  | GET et POST | Création (GET pour affichage du formulaire) |
 

@@ -7,6 +7,6 @@
 | /tasks | TaskController | JSON | GET | liste des tâches en JSON |
 | /task/{id} | TaskController | task.html | GET | Consultation |
 | /task/{id} | TaskController |  | PATCH | Mise à jour|
-| /task/{id} | TaskController |  | DELETE | Suppression |
+| /task/delete/{id} | TaskController |  | GET | Suppression |
 | /task | TaskController |  | GET et POST | Création (GET pour affichage du formulaire) |
 
